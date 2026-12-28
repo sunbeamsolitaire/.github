@@ -13,9 +13,6 @@ There is no account to make and nothing to install.
 **[Solitaire Odds](https://github.com/sunbeamsolitaire/solitaire-odds)**
 Can every game of solitaire be won? Not even close. We dealt 223,000 games across seven kinds of solitaire and searched each one for a way to win. The results, the rules we used and the code are all there, so you can check us.
 
-**[Winnable Solitaire](https://huggingface.co/datasets/sunbeamsolitaire/winnable-solitaire)** (on Hugging Face)
-One thousand shuffled deals with full winning solutions, plus a small checker written in Python. It is made for people testing how well computers plan ahead.
-
 ## <img src="../art/i-paw.png" width="28" alt=""> Four Things We Learned by Dealing a Lot of Cards
 
 1. **TriPeaks almost always gives you a chance.** Only about 1 deal in 33 is hopeless. If you lose, there was very likely a way.
