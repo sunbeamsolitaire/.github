@@ -11,7 +11,7 @@ There is no account to make and nothing to install.
 ## <img src="../art/i-look.png" width="28" alt=""> What We Share Here
 
 **[Solitaire Odds](https://github.com/sunbeamsolitaire/solitaire-odds)**
-Can every game of solitaire be won? Not even close. We dealt 223,000 games across seven kinds of solitaire and searched each one for a way to win. The results, the rules we used and the code are all there, so you can check us.
+Can every game of solitaire be won? Not even close. We dealt 223,000 games across seven kinds of solitaire and searched each one for a way to win. Then we dealt 155,000 more, 5,000 of each of our 31 games, to see how often you would win by just playing. The results, the rules we used and the code for the full search are all there, so you can check us.
 
 **[Winnable Solitaire](https://huggingface.co/datasets/sunbeamsolitaire/winnable-solitaire)** (on Hugging Face)
 One thousand shuffled deals with full winning solutions, plus a small checker written in Python. It is made for people testing how well computers plan ahead.
@@ -30,7 +30,7 @@ One thousand shuffled deals with full winning solutions, plus a small checker wr
 | Learn solitaire by playing tiny practice tables | [How to play](https://sunbeamsolitaire.com/how-to-play-solitaire/) |
 | Use a real deck of cards | [Rule cards to print, in large type](https://sunbeamsolitaire.com/printable-rules/) |
 | Find a game that fits your mood | [All 31 games](https://sunbeamsolitaire.com/games/) |
-| See the odds for more games | [Which games can be won](https://sunbeamsolitaire.com/odds/) |
+| See both numbers for all 31 games | [Which games can you win?](https://sunbeamsolitaire.com/odds/) |
 
 ## <img src="../art/i-post.png" width="28" alt=""> See a Mistake?
 
